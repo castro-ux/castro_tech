@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <meta name="description" content="obsidian script using dmenu" />
+    <meta name="author" content="Leo Castro" />
+    <title>Neovim</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49S4JFVG49"></script>
+    <script>
+       window.dataLayer = window.dataLayer || [];
+       function gtag(){dataLayer.push(arguments);}
+       gtag('js', new Date());
+       gtag('config', 'G-49S4JFVG49');
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <!-- Core Theme CSS (includes Bootstrap) -->
+    <link href="css/styles.css" rel="stylesheet" />
+    <link href="css/dark.css" rel="stylesheet" />
+    <link href="css/custom.css" rel="stylesheet" />
+
+    <!-- Syntax Highlighting Theme -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark-dimmed.min.css"
+    />
+      <style>
+      /* Inline hyperlinks (purple, bold, no underline) */
+      p a {
+	text-decoration: none !important;
+	font-weight: 700;
+	color: #9b2dd1;
+      }
+      p a:hover {
+	text-decoration: none !important;
+	opacity: 0.85;
+      }
+      /* Highlight.js comment color (bash)*/
+      .hljs-comment,
+      .hljs-quote {
+	color: #53b7ff !important;
+      }
+      /* Paragraph spacing */
+      p {
+	line-height: 1.65;
+      }
+      /* Code block styling */
+      .code-box pre {
+	background-color: #1b263b;                  /* navy background */
+	color: #f8f9fa;                             /* light text */
+	border-left: 4px solid #9b2dd1;             /* purple accent */
+	padding: 0rem 1rem;                         /* vertical fixed by line-height */
+	border-radius: 10px;
+	font-size: 0.95rem;
+	line-height: 1.3;
+	overflow-x: auto;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.15);     /* soft depth */
+      }
+      .code-box code {
+	background-color: transparent;
+	color: inherit;                             /* keep syntax highlighting */
+	font-family: "Fira Code", monospace;
+      }
+      </style>
+  
+  </head>
+  <body class="d-flex flex-column h-100 bg-light">
+    <main class="flex-shrink-0">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-white py-3">
+        <div class="container px-5">
+            <a class="navbar-brand" href="index.html">
+                <span class="fw-bolder navbar-brand-name">Leo Castro</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-expanded="false">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+	    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="projects.html">Projects</a>
+                </li>
+		<li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+	    </ul>
+	    </div>
+        </div>
+    </nav>
+
+          <!-- Page Content -->
+    <section class="py-5 project-article">
+       <div class="container px-5">
+       <h1 class="fw-bold text-center mb-4" style="color:#9b2dd1;">The Neovim Way</h1>
+
+ <!-- Project Card -->
+      <div class="row gx-5 justify-content-center">
+	    <div class="col-lg-12 col-xl-10">
+	       <div class="article-content">
+
+      <!-- Article Meta. Everything below is now counted for word count -->
+      <div class="article-meta">
+	<div id="article-date">10 July 2026</div>
+	<div>
+	  <span id="article-word-count"></span>
+      &nbsp;·&nbsp;
+	   <span id="article-reading-time"></span>
+	</div>
+      </div>
+      <br>
+
+
+      <div class="card-body text-start">
+	 <h4 class="fw-bold">The Beginning</h4>
+	    <p>I initially made my transition to Linux about two years ago. I started with Fedora Sway and now run Arch Linux as my daily distro. During this time, I can recall ThePrimeagen and TJ Devries blazing through their code like nothing, smooth as it could be, using NeoVim. Motivated by this, I began playing with LazyVim, but it was quite difficult! I had no idea how to quit or navigate, and was lost as to why there were insert and visual modes. </p>
+	    <p>It wasn't until I took a Database Management with SQL course that I had to figure out a pgAdmin substitute. I couldn't get the GUI to work on Fedora due to port issues, and I needed to fix it quickly as I was already three days into the 7-week session. I discovered that I could write my SQL queries in Neovim and run them in psql. My professor was fine with this, and to my surprise, it actually wasn't bad. After 7 weeks, I had not only learned SQL, but I was also able to use Neovim from a functional perspective.</p>
+	    <p>Fast forward to now, and Neovim/Tmux is always open. I keep it minimal, though a multitude of plugins are available at <a href=" https://neovimcraft.com" target="_blank" rel="noopener noreferrer">neovimcraft</a>. I've tried ricing it in the past, but you can waste countless days customizing it and still not be happy. Now, I keep the number of plugins super light so I can transfer my keybinding skills to Vim whenever I need to spin up a Docker image or edit files on a remote Linux distro on the fly. While Neovim is a fork of Vim, there are still major <a href="https://neovim.io/doc/user/vim_diff" target="_blank" rel="noopener noreferrer">differences</a> between the two. </p>
+	    <p>Neovim is an editor that naturally requires constant learning. The built-in tutorial exists and can be accessed via <code>vimtutor</code> from the terminal, or <code>:help nvim</code> from inside the editor itself. I'm guilty of not utilizing this tool as much as I should, but it truly is a wealth of knowledge. As I continue my dive into DevOps, the importance of reading the official documentation is vital. </p>
+	    <p>Below, I'll present some of the keys and shortcuts I personally use to date. There are many ways to perform similar actions and it just depends on how many keystrokes you're willing to execute.</p>
+
+      <div class="card-body text-start">
+	 <h4 class="fw-bold">Navigation Basics</h4>
+	    <p>There are multiple tutorials that teach you the basics: <code>h</code>, <code>j</code>, <code>k</code>, <code>l</code>, and, of course, <code>:q</code> to exit. Once you break free from using your mouse and arrow keys, your editing speed naturally skyrockets. For larger vertical jumps, combining a line number with a navigation key does the trick. For example, to jump 15 lines up, simply type <code>15k</code>.</p>
+	    <p>If you need to jump larger distances, you can scroll through the file using:
+	    <ul>
+	       <li class="mb-1"><code>Ctrl + u</code>: scroll up half a screen</li>
+	       <li class="mb-1"><code>Ctrl + d</code>: scroll down half a screen</li>
+	    </p>
+	 </div>
+
+
+      <div class="card-body text-start">
+	       <h4 class="fw-bold">Cursor Movement</h4>
+	    <p>For moving around your file with precision, these commands are essential:
+	    <ul>
+	       <li class="mb-1"><code>gg</code>: go to the start of the file </li>
+	       <li class="mb-1"><code>G</code>: go to the end of the file </li>
+	       <li class="mb-1"><code>w</code>: jump forward to the beginning of next word</li>
+	       <li class="mb-1"><code>b</code>: jump backward to the beginning of the previous word</li>
+	       <li class="mb-1"><code>0</code>: go to the beginning of the line</li>
+	       <li class="mb-1"><code>$</code>: go to the end of the line</li>
+	       <li class="mb-1"><code>(</code>: jump to the first character of the previous sentence</li>
+	       <li class="mb-1"><code>)</code>: jump to the first character of the next sentence</li>
+	       <li class="mb-1"><code>gj</code>: move cursor down one line in multi-line text</li>
+	       <li class="mb-1"><code>gk</code>: move cursor up one line in multi-line text</li>
+	    </ul>
+	    </p>
+	    <p> Combining a line number with a command goes a long way. Let's say I want to skip 5 sentences, I would enter <code>5)</code>.</p>
+	 </div>
+
+
+      <div class="card-body text-start">
+	 <h4 class="fw-bold">Paragraph Editing</h4>
+	 <p>Now that we can navigate our editor more freely, making actual edits within a paragraph is the next topic. Instead of manually navigating, these commands and combos drop you straight into <i>Insert mode</i>:
+	    <ul>
+	       <li class="mb-1"><code>I</code>: jump to beginning of the line </li>
+	       <li class="mb-1"><code>A</code>: jump to end of the line</li>
+	       <li class="mb-1"><code>o</code>: insert a new line below the current line</li>
+	       <li class="mb-1"><code>O</code>: insert a new line above the current line</li>
+	       <li class="mb-1"><code>bi</code>: insert at the beginning of the previous word</li>
+	       <li class="mb-1"><code>ea</code>: insert at the end of the next word</li>
+	    </ul>
+	    </p>
+      </div>
+
+<!--insert horizontal line below-->
+<hr class="border-primary-border-2 opacity-35 w-80 mx-auto">
+
+      <div class="card-body text-start">
+	 <h4 class="fw-bold">Text Mutation in Action</h4>
+	 <p>To see how powerful combined commands are, let's look at an example. Imagine your cursor is at the very beginning of this sentence:
+	 </p>
+	 <p class="block-quote">New Jersey bagels are the best!</p>
+	 <p>If you want to delete the word Jersey, you have at least two options: 
+	 <ol>
+	    <li><code>wdaw</code> - w to jump forward to Jersey, then daw to delete the word and its trailing space</li>
+	    <li><code>wdw</code> – w to jump to Jersey, then delete the word</li>
+	 </ol>
+	 <p>Switching to Insert mode and typing "York" yields the perfect sentence :) </p>
+	 <p class="block-quote">New York bagels are the best!</p>
+	 </p>
+      </div>
+
+
+      <div class="card-body text-start">
+	 <h4 class="fw-bold">Visual Block</h4>
+	 <p>Visual Block is a great feature for changing multiple lines at once. I typically use visual block when creating HTML list item elements. In our next example, let's say I want to capitalize the first letter of each line.</p>
+	 
+	 <div class="code-box mb-4">
+	    <pre><code class="language-bash"> 
+thanksgiving
+is
+in
+november
+	    </code></pre>
+	 <ol>
+	    <li>Move cursor to the first letter in t</li>
+	    <li><code>Ctrl + v</code> to enter Visual Block mode</li>
+	    <li><code>3j</code> to highlight the remaining three rows</li>
+	    <li><code>U</code> to capitalize the selected words</li>
+	    </ul>
+      </div>
+
+      <div class="card-body text-start">
+	 <h4 class="fw-bold">Macros and Global Search</h4>
+	 <p>We will end with an example that requires the creation of 25 email addresses in an instant and removes the @ symbol. It just demonstrates the power of Neovim. The first user is as follows:</p>
+	 <p class="block-quote">linux1@email.com</p>
+	 <ol>
+	    <li>Place your cursor on the first line. Enter <code>qa</code> to start recording a macro into register a. </li>
+	    <li><code>yy</code> to yank the current line</li>
+	    <li><code>p</code> to paste it below</li>
+	    <li><code>Ctrl + a</code> to automatically increment the number 1 to 2</li>
+	    <li><code>q</code> to stop recording</li>
+	    <li><code>23@a</code> to repeat the process 23 more times</li>
+	 </ol>
+	 </p>
+	 <p>Now let's remove the @ symbol using the following command.</p>
+      
+	 <div class="code-box mb-4">
+	    <pre><code class="language-bash"> 
+:%s/@//
+	    </code></pre>
+	 <ul>
+	    <li><code>:%</code> to apply the action globally across every single line in the entire file.</li>
+	    <li><code>s</code> s stands for substitute (search and replace).</li>
+	    <li><code>/@//</code> searches for the @ target, but it replaces it with nothing as there is nothing between the second and third slashes.</li>
+	 </ul>
+	 <p>The first slash (/) marks the end of the command name and the start of your search pattern (@). The second slash marks the end of your search pattern and the beginning of what you want to replace it with. The third slash simply closes out the command.</p>
+	 </div>
+
+      <div class="card-body text-start">
+	 <h4 class="fw-bold">The Power of Repetition</h4>
+	 <p>Ultimately, mastering Vim/Neovim isn’t about memorizing every shortcut overnight, but rather, discovering bindings that compound over time. Whether you are automating repetitive tasks with macros or dynamically restructuring paragraphs on the fly, the initial learning curve pays off exponentially in daily workflow speed. It's all about repetition. Stay consistent, and before you know it, your interaction with the editor will become completely fluid. Happy editing!</p>
+
+   <!-- Clearfix to push button below floated image -->
+	   <div class="clearfix"></div>
+	 </div>
+
+	 <!-- Back Button pushed below everything -->
+	 <div class="text-center mt-5 pb-4">
+	   <a class="btn-back" href="projects.html">
+	     ← Back to Projects
+	   </a>
+	 </div>
+      </div>
+    </main>
+
+
+  <!-- FOOTER -->
+  <footer class="py-2" style="background-color: transparent;">
+     <div class="container px-5 text-center">
+	<div class="mb-2">
+	   <a class="small footer-link" href="index.html">Home</a>
+	   <span class="mx-2">&middot;</span>
+	   <a class="small footer-link" href="projects.html">Projects</a>
+	   <span class="mx-2">&middot;</span>
+	   <a class="small footer-link" href="contact.html">Contact</a>
+	</div>
+	<div class="small text-white copyright">&copy; Castro 2026</div>
+     </div>
+  </footer>
+
+    <!-- Scripts -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  // 1. Get article text
+  const articleText = document.querySelector(".article-content").innerText;
+
+  // 2. Count words
+  const wordCount = articleText.trim().split(/\s+/).length;
+
+  // 3. Reading time (average 200 words/min)
+  const readingTime = Math.ceil(wordCount / 200);
+
+  // 4. Insert values into the page
+  document.getElementById("article-reading-time").textContent =
+    `${readingTime} min read`;
+
+  document.getElementById("article-word-count").textContent =
+    `${wordCount} words`;
+});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+    <script src="js/scripts.js"></script>
+  </body>
+</html>
+
+
+

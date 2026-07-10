@@ -11801,8 +11801,8 @@ html {
   white-space: nowrap; /* Prevents a single tag from breaking across lines */
 }
 
-/*inline code */
-p code {
+/* inline code — pill style, but skip code blocks inside <pre> */
+code:not(pre code) {
   background-color: #5f2f3a !important;
   border: 1px solid #4a4a58 !important;
   padding: 3px 7px !important;
@@ -11810,6 +11810,14 @@ p code {
   color: #53b7ff !important;
   font-size: 0.88rem !important;
   font-family: "JetBrains Mono", monospace !important;
+}
+
+.block-quote{
+  border-left: 3px solid #53b7ff;
+  padding: 6px 14px;
+  margin: 12px 0;
+  font-style: italic;
+  color: #cbd5e1;
 }
 
 .copyright {
