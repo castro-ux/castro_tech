@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <meta name="description" content="obsidian script using dmenu" />
+    <meta name="author" content="Leo Castro" />
+    <title>Oncology Rehab</title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-49S4JFVG49"></script>
+    <script>
+       window.dataLayer = window.dataLayer || [];
+       function gtag(){dataLayer.push(arguments);}
+       gtag('js', new Date());
+       gtag('config', 'G-49S4JFVG49');
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <!-- Core Theme CSS (includes Bootstrap) -->
+    <link href="css/styles.css" rel="stylesheet" />
+    <link href="css/dark.css" rel="stylesheet" />
+    <link href="css/custom.css" rel="stylesheet" />
+
+    <!-- Syntax Highlighting Theme -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark-dimmed.min.css"
+    />
+      <style>
+      /* Inline hyperlinks (purple, bold, no underline) */
+      p a {
+	text-decoration: none !important;
+	font-weight: 700;
+	color: #9b2dd1;
+      }
+      p a:hover {
+	text-decoration: none !important;
+	opacity: 0.85;
+      }
+      /* Highlight.js comment color (bash)*/
+      .hljs-comment,
+      .hljs-quote {
+	color: #53b7ff !important;
+      }
+      /* Paragraph spacing */
+      p {
+	line-height: 1.65;
+      }
+      /* Code block styling */
+      .code-box pre {
+	background-color: #1b263b;                  /* navy background */
+	color: #f8f9fa;                             /* light text */
+	border-left: 4px solid #9b2dd1;             /* purple accent */
+	padding: 0rem 1rem;                         /* vertical fixed by line-height */
+	border-radius: 10px;
+	font-size: 0.95rem;
+	line-height: 1.3;
+	overflow-x: auto;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.15);     /* soft depth */
+      }
+      .code-box code {
+	background-color: transparent;
+	color: inherit;                             /* keep syntax highlighting */
+	font-family: "Fira Code", monospace;
+      }
+      </style>
+  
+  </head>
+  <body class="d-flex flex-column h-100 bg-light">
+    <main class="flex-shrink-0">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-white py-3">
+        <div class="container px-5">
+            <a class="navbar-brand" href="index.html">
+                <span class="fw-bolder navbar-brand-name">Leo Castro</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-expanded="false">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+	    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="projects.html">Projects</a>
+                </li>
+		<li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+	    </ul>
+	    </div>
+        </div>
+    </nav>
+
+          <!-- Page Content -->
+    <section class="py-5 project-article">
+       <div class="container px-5">
+       <h1 class="fw-bold text-center mb-4" style="color:#9b2dd1;">A Docker Permission Story</h1>
+
+ <!-- Project Card -->
+      <div class="row gx-5 justify-content-center">
+	    <div class="col-lg-12 col-xl-10">
+	       <div class="article-content">
+
+      <!-- Article Meta. Everything below is now counted for word count -->
+      <div class="article-meta">
+	<div id="article-date">01 August 2026</div>
+	<div>
+	  <span id="article-word-count"></span>
+      &nbsp;·&nbsp;
+	   <span id="article-reading-time"></span>
+	</div>
+      </div>
+      <br>
+
+
+
+      <div class="row gx-3 align-items-stretch mb-4 hero-row">
+	  <!-- LEFT SIDE -->
+	  <div class="col-md-8">
+		  <p>After weeks of talking about it, my wife and I finally sat down to build a website for her rehabilitation business. It took a couple of weeks of working intermittently around family duties at home and work, but it was a rewarding project. As an occupational therapist myself, I enjoyed merging DevOps and rehabilitation. 
+	 <p><u><a href="https://lymphcareathome.com" target="_blank" rel="noopener noreferer">lymphcareathome.com</a></u>
+	 </p>
+	  </div>
+
+
+ <div class="col-md-4 text-md-end hero-media-col">
+	    <div class="hero-media">
+	      <img src="assets/09_lymph/lymph.png"
+		   alt="Screenshot of the rehab website homepage"
+		   class="article-img-full img-fluid">
+	    </div>
+	  </div>
+	</div>
+
+
+	 <h4 class="fw-bold">The Build</h4>
+	 <p>She already had a design direction in mind: a calming palette, a minimal layout, and a quick turnaround as she had an upcoming meeting with stakeholders. Claude Sonnet 5 had recently shipped, so it was the right time to trial front end scaffolding using HTML, CSS, and JS. Within a few minutes, it had a decent framework. From there it was manual iteration on my end: removing stray list elements, creating images, adding additional sections, and adjusting general aesthetics. For example, I removed the hero slider, tried an icon-card version, and landed back on pill-style tags for the <i>Services</i> section.</p> 
+
+	 <p>My workflow was entirely in tmux and Neovim. I used nginx to preview my static changes on localhost. I'm not a web developer, but after using Vim as a daily driver for the past 9 months, HTML/CSS edits were a breeze. Unsurprisingly, the part that took the longest was drafting and finalizing the content. 
+	 </p>
+
+	 <h4 class="fw-bold">Domain and DNS</h4>
+	 <p>With the content and aesthetics in good shape, next came choosing a domain name. That's always a tedious process. Cloudflare was used because their DNS tooling and configuration options are easy to work with, and at ~$12/year it's hard to argue with.
+	 </p>
+	 <p>The project repo lives on GitHub. I'm treating this as a chance to learn in public, and since it's a static site, there isn't much deployment complexity to hide. I initialized the repo locally, pushed with Git, and configured my DNS records following GitHub Pages docs. </p>
+
+<!--insert horizontal line below-->
+<hr class="border-primary-border-2 opacity-35 w-80 mx-auto">
+
+	 <h4 class="fw-bold">Where It Got Interesting: Permissions</h4>
+	 <p>It was finally time to build the back end. I ran into a classic Linux problem disguised as a Docker problem: images weren't loading, and nginx was returning 403 errors.
+	 </p>
+
+	 <p>Unix uses three ownership classes:<code>owner</code>, <code>group</code>, and <code>other</code>. 
+
+	<div class="audience-diagram" role="img" aria-label="644: 6 for owner, 4 for group, 4 for other">
+	  <div class="audience-col">
+	    <span class="audience-digit">6</span>
+	    <span class="audience-label">owner</span>
+	  </div>
+	  <div class="audience-col">
+	    <span class="audience-digit">4</span>
+	    <span class="audience-label">group</span>
+	  </div>
+	  <div class="audience-col">
+	    <span class="audience-digit">4</span>
+	    <span class="audience-label">other</span>
+	  </div>
+	</div>
+
+	<ul class="audience-list">
+	  <li><strong>Owner:</strong> the user who owns the file</li>
+	  <li><strong>Group:</strong> members of the file's group</li>
+	  <li><strong>Other:</strong> everyone else</li>
+	</ul>
+
+
+	<p> Each group has a permission type, along with a symbolic and octal value. If a permission is not set, its value is 0. <i>Mode</i> is represented by adding the values of the permissions desired for a given file or folder.
+
+	<table class="perm-table">
+	  <thead>
+	    <tr>
+	      <th scope="col">Permission</th>
+	      <th scope="col">Symbolic Value</th>
+	      <th scope="col">Octal Value</th>
+	    </tr>
+	  </thead>
+	  <tbody>
+   	    <tr>
+	      <td data-label="Permission">No permission</td>
+	      <td data-label="Symbolic Value"><code>-</code></td>
+	      <td data-label="Octal Value">0</td>
+	    </tr>
+	    <tr>
+	      <td data-label="Permission">Execute</td>
+	      <td data-label="Symbolic Value"><code>x</code></td>
+	      <td data-label="Octal Value">1</td>
+	    </tr>
+	    <tr>
+	      <td data-label="Permission">Write</td>
+	      <td data-label="Symbolic Value"><code>w</code></td>
+	      <td data-label="Octal Value">2</td>
+	    </tr>
+	    <tr>
+	      <td data-label="Permission">Read</td>
+	      <td data-label="Symbolic Value"><code>r</code></td>
+	      <td data-label="Octal Value">4</td>
+	    </tr>
+	  </tbody>
+	</table>
+
+	</p>
+	 <p> Each digit is a sum. For example, 6 is <code>read/write</code> (4+2), 4 is <code>read</code> only, and 5 is <code>read/execute</code> (4+1).
+
+	<table class="perm-table">
+	  <thead>
+	    <tr>
+	      <th scope="col">Mode</th>
+	      <th scope="col">Symbolic Value</th>
+	      <th scope="col">Owner</th>
+	      <th scope="col">Group</th>
+	      <th scope="col">Other</th>
+	    </tr>
+	  </thead>
+	  <tbody>
+	    <tr>
+	      <td data-label="Mode">600</td>
+	      <td data-label="Symbolic Value"><code>rw- --- ---</code></td>
+	      <td data-label="Owner">read, write</td>
+	      <td data-label="Group">none</td>
+	      <td data-label="Other">none</td>
+	    </tr>
+	    <tr>
+	      <td data-label="Mode">644</td>
+	      <td data-label="Symbolic Value"><code>rw- r-- r--</code></td>
+	      <td data-label="Owner">read, write</td>
+	      <td data-label="Group">read</td>
+	      <td data-label="Other">read</td>
+	    </tr>
+	  <tr>
+	      <td data-label="Mode">755</td>
+	      <td data-label="Symbolic Value"><code>rwx r-x r-x</code></td>
+	      <td data-label="Owner">read, write, execute</td>
+	      <td data-label="Group">read, execute</td>
+	      <td data-label="Other">read, execute</td>
+	    </tr>
+	  </tbody>
+	</table>
+	 </p>
+
+	 <p><i>For directories, <code>execute</code> means <code>traverse</code> (enter and reach files inside).</i></p>
+	
+	 <h4 class="fw-bold">The Bind Mount Problem</h4> 
+	 <p>Bind mounts replace the image's files. Unlike <code>COPY</code>, which snapshots files into the image at build time, a bind mount stays linked to your host folder. Any change you make locally shows up in the container immediately. In my Dockerfile, I had <code>RUN chmod -R 755 /usr/share/nginx/html/assets</code>, which worked fine on a built image. But the moment I switched to <code>-v $(pwd):/usr/share/nginx/html</code> for live preview during development, nginx started serving straight from my local filesystem. At runtime, nginx sees my laptop's files instead of the image's fixed copies, so the permissions I set during the build no longer apply. Inside the container, nginx runs as its own user, so it needs <code>other</code> permissions to read a file and traverse a directory. My files were <code>600</code>, which left <code>other</code> with no access.</p>
+
+	 <p>Directory permissions work the same way. The folder showed as <code>drw-r--r--</code>, where the leading <b>d</b> means directory. The remaining nine characters split into <code>rw- | r-- | r--</code>, which is mode <code>644</code>. That is normal for a file, but wrong for a directory. On a directory, <b>r</b> lets you list names and <b>x</b> lets you traverse it. To serve the logo image at <code>/assets/logo.png</code>, nginx has to pass through <code>/assets/</code>. Without <b>x</b> on that folder, the kernel refuses before it even checks the file's own permissions. The files inside were readable, but the folder was a locked door. Directories conventionally need <code>755</code> along the full path. </p>
+	 <p>That was the 403 error. Once the permissions were fixed, the images loaded correctly. It was a small issue that caused a headache because I did not fully understand Linux permissions in practice. </p>
+
+
+<!--insert horizontal line below-->
+<hr class="border-primary-border-2 opacity-35 w-80 mx-auto">
+
+
+	 <h4 class="fw-bold">Reflections</h4>
+	 <p>It was a great project to see Claude in action as a front-end partner while I handled the back end infrastructure: Docker, DNS, and deployment. Claude also guided me through the permission errors during development, though I didn't truly understand what was happening at the time. It wasn't until I sat down to write this article that I read up on permissions and tried to explain them myself. I only covered the surface, but a basic grasp of permissions is essential for any Linux administrator.</p>
+	 <p>In terms of future development, I would like to self-host everything: move the repo to Forgejo, run <code>cloudflared</code> on my server for an outbound connection to Cloudflare, and run deployments via GitOps. I used Formspree for the contact form, but if usage grows, I'll replace it with a self-hosted n8n workflow or an agent that handles Gmail/SMTP notifications and automatic replies to the client. </p>
+	 <p>Lastly, though Claude was a great front-end partner, I chose to deploy the back end infrastructure myself. The point of the project was to keep practicing my back end skills while still touching some HTML/CSS along the way.</p>
+
+
+   <!-- Clearfix to push button below floated image -->
+	   <div class="clearfix"></div>
+	 </div>
+
+	 <!-- Back Button pushed below everything -->
+	 <div class="text-center mt-5 pb-4">
+	   <a class="btn-back" href="projects.html">
+	     ← Back to Projects
+	   </a>
+	 </div>
+      </div>
+    </main>
+
+
+  <!-- FOOTER -->
+  <footer class="py-2" style="background-color: transparent;">
+     <div class="container px-5 text-center">
+	<div class="mb-2">
+	   <a class="small footer-link" href="index.html">Home</a>
+	   <span class="mx-2">&middot;</span>
+	   <a class="small footer-link" href="projects.html">Projects</a>
+	   <span class="mx-2">&middot;</span>
+	   <a class="small footer-link" href="contact.html">Contact</a>
+	</div>
+	<div class="small text-white copyright">&copy; Castro 2026</div>
+     </div>
+  </footer>
+
+    <!-- Scripts -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  // 1. Get article text
+  const articleText = document.querySelector(".article-content").innerText;
+
+  // 2. Count words
+  const wordCount = articleText.trim().split(/\s+/).length;
+
+  // 3. Reading time (average 200 words/min)
+  const readingTime = Math.ceil(wordCount / 200);
+
+  // 4. Insert values into the page
+  document.getElementById("article-reading-time").textContent =
+    `${readingTime} min read`;
+
+  document.getElementById("article-word-count").textContent =
+    `${wordCount} words`;
+});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+    <script src="js/scripts.js"></script>
+  </body>
+</html>
+
